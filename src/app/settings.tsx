@@ -1,7 +1,7 @@
 import { BottomNavigation } from "@/components/bottomNavigation"
 import { AudioLines, ChevronRight, Headphones, Info, MessageSquare, ShieldCheck, X } from "lucide-react-native"
 import { useState } from "react"
-import { Modal, Pressable, ScrollView, StyleSheet, Text, View } from "react-native"
+import { Alert, Linking, Modal, Pressable, ScrollView, StyleSheet, Text, View } from "react-native"
 import { SafeAreaView } from "react-native-safe-area-context"
 
 
@@ -11,6 +11,16 @@ export default function Settings() {
     const [showPrivacyInformation, setShowPrivacyInformation] = useState(false)
     const [showAbout, setShowAbout] = useState(false)
 
+    // open email to send feedback
+    const sendFeedback = async () => {
+        try {
+            await Linking.openURL(
+                "mailto:your-email@example.com?subject=Audio%20Journal%20Feedback"
+            )
+        } catch (error) {
+            Alert.alert("Error", "Could not open email application.")
+        }
+    }
     return (
         <SafeAreaView style={styles.container}>
             <Text style={styles.heading}>Settings</Text>
@@ -22,7 +32,7 @@ export default function Settings() {
                 </View>
                 <Text style={styles.sectionTitle}>Support</Text>
                 <View style={styles.section}>
-                    <Pressable style={styles.option}>
+                    <Pressable style={styles.option} onPress={sendFeedback}>
                         <MessageSquare size={22} color={'#EF4C1D'} />
                         <View style={styles.optionText}>
                             <Text style={styles.title}>Send feedback</Text>
