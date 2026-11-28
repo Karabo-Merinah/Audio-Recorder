@@ -143,17 +143,31 @@ This allows saved recordings to remain available after closing and reopening the
 
 ### App preview
 
+## Home page
+
 ![Home page](./home_page.png)
+
+## Empty state home page
 
 ![Empty state home page](./empty_state.png)
 
+## Recording page 
+
+![Record page](./record_page.png)
+
+## Renaming recording
+
 ![Renaming recording](./renaming_recording.png)
+
+## Confirmation dialog to delete recording
 
 ![Confirm delete recording](./confirm_delete.png)
 
+## Settings page 
+
 ![Settings page](./settings_page.png)
 
-![Record page](./record_page.png)
+
 
 ## What I Have Learnt
 
