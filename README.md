@@ -1,56 +1,144 @@
-# Welcome to your Expo app 👋
+# Audio Journal
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Audio Journal is an offline mobile audio recording application developed using React Native, Expo and TypeScript. The application allows users to record, play, organise and manage voice recordings directly on their devices without requiring an internet connection for its core functionality.
 
-## Get started
+## APK Download
 
-1. Install dependencies
+Download and install the Android application using the link below:
 
-   ```bash
-   npm install
-   ```
+[Download APK](INSERT_GOOGLE_DRIVE_LINK)
 
-2. Start the app
+## Features
 
-   ```bash
-   npx expo start
-   ```
+- **Audio Recording:** Record audio using the device's microphone.
+- **Recording Controls:** Start, pause, resume and stop audio recordings.
+- **Recording Timer:** Display the duration of an active recording.
+- **Audio Playback:** Play, pause and resume saved recordings.
+- **Recording Management:** View, rename and delete saved recordings.
+- **Search:** Find recordings by name.
+- **Local Storage:** Store audio files and recording information locally.
+- **Empty States:** Display illustrations and helpful messages when no recordings or search results are available.
+- **Help and Support:** Provide instructions for using the application.
+- **Privacy:** Display information about microphone permissions and local data storage.
+- **About:** Display application information and key features.
+- **Feedback:** Allow users to submit feedback through their email application.
+- **Offline Functionality:** Record, play and manage audio without an internet connection.
 
-In the output, you'll find options to open the app in a
+## Technologies Used
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+ React Native | Mobile application development 
+ Expo | Application development and testing 
+ TypeScript | Type safety and application logic 
+ Expo Router | Screen navigation and routing 
+ Expo Audio | Audio recording and playback 
+ Expo FileSystem | Permanent audio file storage
+ AsyncStorage | Storage of recording information 
+ Lucide React Native | Application icons 
+ StyleSheet | Component styling and layout 
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Application Screens
 
-## Get a fresh project
+### Home Screen
 
-When you're ready, run:
+Displays saved recordings, recording names, dates and durations. Users can play, search, rename and delete their recordings.
+
+### Recording Screen
+
+Allows users to start, pause, resume and stop audio recordings while displaying a recording timer.
+
+### Settings Screen
+
+Provides access to Help and Support, Privacy, About Audio Journal and Send Feedback.
+
+## Components
+
+| Component | Description |
+|---|---|
+| Header | Displays the application name, logo, search button and add recording button. |
+| BottomNavigation | Provides navigation between the Home, Recording and Settings screens. |
+| VoiceNoteLayout | Displays individual recording cards and provides playback, rename and delete functionality. |
+| Modal | Displays help, privacy and application information. |
+| FlatList | Displays saved and filtered recordings. |
+| Pressable | Handles user interactions with buttons and icons. |
+| TextInput | Accepts search terms and updated recording names. |
+| SafeAreaView | Positions content within the device's safe display area. |
+| ScrollView | Allows users to scroll through settings and modal content. |
+
+
+
+## Installation and Setup
+
+1. Clone the repository.
 
 ```bash
-npm run reset-project
+git https://github.com/Karabo-Merinah/Audio-Recorder.git
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+2. Navigate to the project directory.
 
-### Other setup steps
+```bash
+cd audio-recorder
+```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+3. Install the required dependencies.
 
-## Learn more
+```bash
+npm install
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+4. Start the Expo development server.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npx expo start
+```
 
-## Join the community
+5. Scan the QR code using Expo Go or run the application on a supported emulator.
 
-Join our community of developers creating universal apps.
+## Data Storage
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+The application uses Expo FileSystem to store recorded audio files in the application's document directory.
+
+AsyncStorage is used to store recording information, including:
+
+- Recording ID
+- Recording name
+- Recording duration
+- Recording date and time
+- Audio file path
+
+This allows saved recordings to remain available after closing and reopening the application.
+
+## What I Have Learnt
+
+Throughout the development of this application, I gained practical experience in:
+
+- Recording and playing audio using Expo Audio.
+- Requesting and handling microphone permissions.
+- Implementing dynamic recording and playback timers.
+- Managing audio files using Expo FileSystem.
+- Persisting application data using AsyncStorage.
+- Implementing CRUD operations for audio recordings.
+- Using React hooks to manage component state.
+- Implementing navigation using Expo Router.
+- Creating reusable React Native components.
+- Implementing search and filtering functionality.
+- Creating modals and confirmation dialogs.
+- Handling errors and providing user feedback.
+- Opening external applications using React Native Linking.
+- Designing user-friendly mobile interfaces using StyleSheet.
+- Debugging and resolving React Native rendering errors.
+
+
+## Future Improvements
+
+- Cloud backup and synchronisation.
+- Audio sharing and exporting.
+- Recording categories.
+- Dynamic audio waveform visualisation.
+- Dark mode support.
+
+## Privacy
+
+Audio recordings are stored locally on the user's device. Microphone permission is required to create recordings.
+
+The core application functions do not require an internet connection. Sending feedback requires an email application and an internet connection to deliver the message.
