@@ -27,13 +27,29 @@ Download and install the Android application using the link below:
 ## Technologies Used
 
  React Native | Mobile application development 
- Expo | Application development and testing 
+
+
+ Expo | Application development and testing
+
+
  TypeScript | Type safety and application logic 
+
+
  Expo Router | Screen navigation and routing 
+
+
  Expo Audio | Audio recording and playback 
+
+
  Expo FileSystem | Permanent audio file storage
+
+
  AsyncStorage | Storage of recording information 
+
+
  Lucide React Native | Application icons 
+
+
  StyleSheet | Component styling and layout 
 
 ## Application Screens
@@ -52,17 +68,33 @@ Provides access to Help and Support, Privacy, About Audio Journal and Send Feedb
 
 ## Components
 
-| Component | Description |
-|---|---|
-| Header | Displays the application name, logo, search button and add recording button. |
-| BottomNavigation | Provides navigation between the Home, Recording and Settings screens. |
-| VoiceNoteLayout | Displays individual recording cards and provides playback, rename and delete functionality. |
-| Modal | Displays help, privacy and application information. |
-| FlatList | Displays saved and filtered recordings. |
-| Pressable | Handles user interactions with buttons and icons. |
-| TextInput | Accepts search terms and updated recording names. |
-| SafeAreaView | Positions content within the device's safe display area. |
-| ScrollView | Allows users to scroll through settings and modal content. |
+
+ Header | Displays the application name, logo, search button and add recording button. |
+
+ 
+ BottomNavigation | Provides navigation between the Home, Recording and Settings screens. |
+
+
+ VoiceNoteLayout | Displays individual recording cards and provides playback, rename and delete functionality. 
+
+
+ Modal | Displays help, privacy and application information. 
+
+
+FlatList | Displays saved and filtered recordings. 
+
+
+ Pressable | Handles user interactions with buttons and icons. 
+
+
+ TextInput | Accepts search terms and updated recording names. 
+
+
+ SafeAreaView | Positions content within the device's safe display area. 
+
+
+ ScrollView | Allows users to scroll through 
+ settings and modal content. 
 
 
 
