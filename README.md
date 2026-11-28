@@ -71,7 +71,7 @@ Provides access to Help and Support, Privacy, About Audio Journal and Send Feedb
 
  Header | Displays the application name, logo, search button and add recording button. |
 
- 
+
  BottomNavigation | Provides navigation between the Home, Recording and Settings screens. |
 
 
@@ -139,6 +139,21 @@ AsyncStorage is used to store recording information, including:
 - Audio file path
 
 This allows saved recordings to remain available after closing and reopening the application.
+
+
+### App preview
+
+![Home page](./home_page.png)
+
+![Empty state home page](./empty_state.png)
+
+![Renaming recording](./renaming_recording.png)
+
+![Confirm delete recording](./confirm_delete.png)
+
+![Settings page](./settings_page.png)
+
+![Record page](./record_page.png)
 
 ## What I Have Learnt
 
