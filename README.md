@@ -6,7 +6,7 @@ Audio Journal is an offline mobile audio recording application developed using R
 
 Download and install the Android application using the link below:
 
-[Download APK](INSERT_GOOGLE_DRIVE_LINK)
+[Download APK](https://drive.google.com/drive/folders/1SfmeXDYzwdXYDU7W0kkLt0eXzEVJhvMQ?usp=sharing)
 
 ## Features
 
